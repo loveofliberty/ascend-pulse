@@ -1,17 +1,17 @@
 {
   "online_since": "2026-09-13",
-  "updated_at": "2026-11-29T17:00:11.696428+00:00",
-  "price_ada": 1.478,
-  "change_24h_pct": -3.07,
+  "updated_at": "2026-11-29T20:00:29.723637+00:00",
+  "price_ada": 1.492,
+  "change_24h_pct": -3.75,
   "unique_stakers": 626,
   "stakers_change_24h": 2,
   "stakers_change_24h_pct": 0.3205128205128205,
   "total_staked": 12246233.010270998,
   "total_staked_change_24h": 1999.224229004234,
   "total_staked_change_24h_pct": 0.016327883507772298,
-  "reward_pool_usdc": 4116.634351,
-  "reward_pool_change_24h": 48.11574699999983,
-  "reward_pool_change_24h_pct": 1.1826355409237754,
+  "reward_pool_usdc": 4125.346146,
+  "reward_pool_change_24h": 52.524329999999736,
+  "reward_pool_change_24h_pct": 1.28962995124557,
   "next_distribution": "2026-12-18",
   "history": [
     {
@@ -1891,53 +1891,11 @@
       "reward_pool_usdc": 3805.852611
     },
     {
-      "timestamp": "2026-11-26T17:00:07.926563+00:00",
-      "price_ada": 1.527,
-      "unique_stakers": 620,
-      "total_staked": 12238655.665392999,
-      "reward_pool_usdc": 3824.120084
-    },
-    {
-      "timestamp": "2026-11-26T17:22:30.226672+00:00",
-      "price_ada": 1.527,
-      "unique_stakers": 620,
-      "total_staked": 12238655.665392999,
-      "reward_pool_usdc": 3824.586402
-    },
-    {
       "timestamp": "2026-11-26T17:52:37.628718+00:00",
       "price_ada": 1.535,
       "unique_stakers": 620,
       "total_staked": 12238655.665392999,
       "reward_pool_usdc": 3825.213781
-    },
-    {
-      "timestamp": "2026-11-26T18:22:44.065019+00:00",
-      "price_ada": 1.537,
-      "unique_stakers": 620,
-      "total_staked": 12238655.665392999,
-      "reward_pool_usdc": 3825.840918
-    },
-    {
-      "timestamp": "2026-11-26T18:52:46.431966+00:00",
-      "price_ada": 1.54,
-      "unique_stakers": 620,
-      "total_staked": 12238655.665392999,
-      "reward_pool_usdc": 3829.968654
-    },
-    {
-      "timestamp": "2026-11-26T19:22:54.206051+00:00",
-      "price_ada": 1.479,
-      "unique_stakers": 620,
-      "total_staked": 12238655.665392999,
-      "reward_pool_usdc": 3830.596231
-    },
-    {
-      "timestamp": "2026-11-26T19:53:02.502990+00:00",
-      "price_ada": 1.484,
-      "unique_stakers": 620,
-      "total_staked": 12238655.665392999,
-      "reward_pool_usdc": 3831.224137
     },
     {
       "timestamp": "2026-11-26T20:00:08.493177+00:00",
@@ -3044,6 +3002,55 @@
       "unique_stakers": 626,
       "total_staked": 12246233.010270998,
       "reward_pool_usdc": 4116.634351
+    },
+    {
+      "timestamp": "2026-11-29T17:11:34.654667+00:00",
+      "price_ada": 1.472,
+      "unique_stakers": 626,
+      "total_staked": 12246233.010270998,
+      "reward_pool_usdc": 4116.871412
+    },
+    {
+      "timestamp": "2026-11-29T17:41:33.697585+00:00",
+      "price_ada": 1.476,
+      "unique_stakers": 626,
+      "total_staked": 12246233.010270998,
+      "reward_pool_usdc": 4117.496552
+    },
+    {
+      "timestamp": "2026-11-29T18:11:38.165253+00:00",
+      "price_ada": 1.476,
+      "unique_stakers": 626,
+      "total_staked": 12246233.010270998,
+      "reward_pool_usdc": 4118.256938
+    },
+    {
+      "timestamp": "2026-11-29T18:41:45.178527+00:00",
+      "price_ada": 1.487,
+      "unique_stakers": 626,
+      "total_staked": 12246233.010270998,
+      "reward_pool_usdc": 4118.883992
+    },
+    {
+      "timestamp": "2026-11-29T19:11:55.807433+00:00",
+      "price_ada": 1.487,
+      "unique_stakers": 626,
+      "total_staked": 12246233.010270998,
+      "reward_pool_usdc": 4122.159413
+    },
+    {
+      "timestamp": "2026-11-29T19:42:10.831565+00:00",
+      "price_ada": 1.492,
+      "unique_stakers": 626,
+      "total_staked": 12246233.010270998,
+      "reward_pool_usdc": 4124.964417
+    },
+    {
+      "timestamp": "2026-11-29T20:00:29.723637+00:00",
+      "price_ada": 1.492,
+      "unique_stakers": 626,
+      "total_staked": 12246233.010270998,
+      "reward_pool_usdc": 4125.346146
     }
   ]
 }
