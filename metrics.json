@@ -1,17 +1,17 @@
 {
   "online_since": "2026-09-13",
-  "updated_at": "2026-12-17T14:00:06.609571+00:00",
-  "price_ada": 0.931,
-  "change_24h_pct": -7.84,
+  "updated_at": "2026-12-17T17:00:07.401570+00:00",
+  "price_ada": 0.946,
+  "change_24h_pct": -8.8,
   "unique_stakers": 642,
   "stakers_change_24h": 0,
   "stakers_change_24h_pct": 0.0,
   "total_staked": 12095753.008258011,
   "total_staked_change_24h": -13684.154217999429,
   "total_staked_change_24h_pct": -0.11300404828395373,
-  "reward_pool_usdc": 8533.016751,
-  "reward_pool_change_24h": 107.40520699999979,
-  "reward_pool_change_24h_pct": 1.2747467224083526,
+  "reward_pool_usdc": 8556.356885,
+  "reward_pool_change_24h": 91.79381599999942,
+  "reward_pool_change_24h_pct": 1.0844483672899599,
   "next_distribution": "2026-12-18",
   "history": [
     {
@@ -2248,55 +2248,6 @@
       "reward_pool_usdc": 8079.294305
     },
     {
-      "timestamp": "2026-12-14T13:33:13.102474+00:00",
-      "price_ada": 1.065,
-      "unique_stakers": 641,
-      "total_staked": 12133331.226341013,
-      "reward_pool_usdc": 8084.434163
-    },
-    {
-      "timestamp": "2026-12-14T14:00:18.478812+00:00",
-      "price_ada": 1.065,
-      "unique_stakers": 641,
-      "total_staked": 12133331.226341013,
-      "reward_pool_usdc": 8084.998515
-    },
-    {
-      "timestamp": "2026-12-14T14:03:22.261497+00:00",
-      "price_ada": 1.065,
-      "unique_stakers": 641,
-      "total_staked": 12133331.226341013,
-      "reward_pool_usdc": 8085.062712
-    },
-    {
-      "timestamp": "2026-12-14T14:33:46.195884+00:00",
-      "price_ada": 1.067,
-      "unique_stakers": 641,
-      "total_staked": 12133331.226341013,
-      "reward_pool_usdc": 8085.695559
-    },
-    {
-      "timestamp": "2026-12-14T15:04:08.560304+00:00",
-      "price_ada": 1.065,
-      "unique_stakers": 641,
-      "total_staked": 12133331.226341013,
-      "reward_pool_usdc": 8088.516225
-    },
-    {
-      "timestamp": "2026-12-14T15:34:20.439863+00:00",
-      "price_ada": 1.068,
-      "unique_stakers": 641,
-      "total_staked": 12133331.226341013,
-      "reward_pool_usdc": 8089.760136
-    },
-    {
-      "timestamp": "2026-12-14T16:04:34.792129+00:00",
-      "price_ada": 1.068,
-      "unique_stakers": 641,
-      "total_staked": 12133331.226341013,
-      "reward_pool_usdc": 8092.589903
-    },
-    {
       "timestamp": "2026-12-14T16:34:45.726907+00:00",
       "price_ada": 1.071,
       "unique_stakers": 641,
@@ -3429,6 +3380,55 @@
       "unique_stakers": 642,
       "total_staked": 12095753.008258011,
       "reward_pool_usdc": 8533.016751
+    },
+    {
+      "timestamp": "2026-12-17T14:28:59.525927+00:00",
+      "price_ada": 0.948,
+      "unique_stakers": 642,
+      "total_staked": 12095753.008258011,
+      "reward_pool_usdc": 8534.312901
+    },
+    {
+      "timestamp": "2026-12-17T14:59:14.131550+00:00",
+      "price_ada": 0.934,
+      "unique_stakers": 642,
+      "total_staked": 12095753.008258011,
+      "reward_pool_usdc": 8535.86813
+    },
+    {
+      "timestamp": "2026-12-17T15:29:21.910156+00:00",
+      "price_ada": 0.934,
+      "unique_stakers": 642,
+      "total_staked": 12095753.008258011,
+      "reward_pool_usdc": 8543.959369
+    },
+    {
+      "timestamp": "2026-12-17T15:59:36.494973+00:00",
+      "price_ada": 0.94,
+      "unique_stakers": 642,
+      "total_staked": 12095753.008258011,
+      "reward_pool_usdc": 8545.254429
+    },
+    {
+      "timestamp": "2026-12-17T16:29:40.216542+00:00",
+      "price_ada": 0.946,
+      "unique_stakers": 642,
+      "total_staked": 12095753.008258011,
+      "reward_pool_usdc": 8550.68573
+    },
+    {
+      "timestamp": "2026-12-17T16:59:42.540562+00:00",
+      "price_ada": 0.946,
+      "unique_stakers": 642,
+      "total_staked": 12095753.008258011,
+      "reward_pool_usdc": 8556.348519
+    },
+    {
+      "timestamp": "2026-12-17T17:00:07.401570+00:00",
+      "price_ada": 0.946,
+      "unique_stakers": 642,
+      "total_staked": 12095753.008258011,
+      "reward_pool_usdc": 8556.356885
     }
   ]
 }
