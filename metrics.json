@@ -1,17 +1,17 @@
 {
   "online_since": "2026-09-13",
-  "updated_at": "2026-12-20T08:00:09.529017+00:00",
-  "price_ada": 0.957,
-  "change_24h_pct": -3.76,
+  "updated_at": "2026-12-20T11:00:06.994442+00:00",
+  "price_ada": 0.964,
+  "change_24h_pct": -2.92,
   "unique_stakers": 646,
   "stakers_change_24h": 1,
   "stakers_change_24h_pct": 0.15503875968992248,
   "total_staked": 12049813.126119005,
   "total_staked_change_24h": -2539.8147260025144,
   "total_staked_change_24h_pct": -0.021073185779310943,
-  "reward_pool_usdc": 163.790906,
-  "reward_pool_change_24h": 36.033528000000004,
-  "reward_pool_change_24h_pct": 28.204655233296975,
+  "reward_pool_usdc": 167.540317,
+  "reward_pool_change_24h": 33.55821799999998,
+  "reward_pool_change_24h_pct": 25.04679225841952,
   "next_distribution": "2027-01-18",
   "history": [
     {
@@ -2311,55 +2311,6 @@
       "reward_pool_usdc": 8519.083575
     },
     {
-      "timestamp": "2026-12-17T07:56:55.803010+00:00",
-      "price_ada": 1.012,
-      "unique_stakers": 642,
-      "total_staked": 12095753.008258011,
-      "reward_pool_usdc": 8521.931997
-    },
-    {
-      "timestamp": "2026-12-17T08:00:36.570257+00:00",
-      "price_ada": 1.012,
-      "unique_stakers": 642,
-      "total_staked": 12095753.008258011,
-      "reward_pool_usdc": 8522.008373
-    },
-    {
-      "timestamp": "2026-12-17T08:27:10.505613+00:00",
-      "price_ada": 1.012,
-      "unique_stakers": 642,
-      "total_staked": 12095753.008258011,
-      "reward_pool_usdc": 8522.851762
-    },
-    {
-      "timestamp": "2026-12-17T08:57:24.198217+00:00",
-      "price_ada": 0.902,
-      "unique_stakers": 642,
-      "total_staked": 12095753.008258011,
-      "reward_pool_usdc": 8523.954842
-    },
-    {
-      "timestamp": "2026-12-17T09:27:23.055476+00:00",
-      "price_ada": 0.946,
-      "unique_stakers": 642,
-      "total_staked": 12095753.008258011,
-      "reward_pool_usdc": 8525.21501
-    },
-    {
-      "timestamp": "2026-12-17T09:57:31.657624+00:00",
-      "price_ada": 0.897,
-      "unique_stakers": 642,
-      "total_staked": 12095753.008258011,
-      "reward_pool_usdc": 8525.843248
-    },
-    {
-      "timestamp": "2026-12-17T10:27:44.962910+00:00",
-      "price_ada": 0.913,
-      "unique_stakers": 642,
-      "total_staked": 12095753.008258011,
-      "reward_pool_usdc": 8526.472015
-    },
-    {
       "timestamp": "2026-12-17T10:57:43.159544+00:00",
       "price_ada": 0.923,
       "unique_stakers": 642,
@@ -3457,6 +3408,55 @@
       "unique_stakers": 646,
       "total_staked": 12049813.126119005,
       "reward_pool_usdc": 163.790906
+    },
+    {
+      "timestamp": "2026-12-20T08:19:51.632014+00:00",
+      "price_ada": 0.96,
+      "unique_stakers": 646,
+      "total_staked": 12049813.126119005,
+      "reward_pool_usdc": 164.198488
+    },
+    {
+      "timestamp": "2026-12-20T08:50:13.046179+00:00",
+      "price_ada": 0.96,
+      "unique_stakers": 646,
+      "total_staked": 12049813.126119005,
+      "reward_pool_usdc": 164.833635
+    },
+    {
+      "timestamp": "2026-12-20T09:20:25.463688+00:00",
+      "price_ada": 0.964,
+      "unique_stakers": 646,
+      "total_staked": 12049813.126119005,
+      "reward_pool_usdc": 165.462954
+    },
+    {
+      "timestamp": "2026-12-20T09:50:28.701991+00:00",
+      "price_ada": 0.964,
+      "unique_stakers": 646,
+      "total_staked": 12049813.126119005,
+      "reward_pool_usdc": 166.089132
+    },
+    {
+      "timestamp": "2026-12-20T10:20:34.186394+00:00",
+      "price_ada": 0.964,
+      "unique_stakers": 646,
+      "total_staked": 12049813.126119005,
+      "reward_pool_usdc": 166.716439
+    },
+    {
+      "timestamp": "2026-12-20T10:50:36.747613+00:00",
+      "price_ada": 0.964,
+      "unique_stakers": 646,
+      "total_staked": 12049813.126119005,
+      "reward_pool_usdc": 167.342073
+    },
+    {
+      "timestamp": "2026-12-20T11:00:06.994442+00:00",
+      "price_ada": 0.964,
+      "unique_stakers": 646,
+      "total_staked": 12049813.126119005,
+      "reward_pool_usdc": 167.540317
     }
   ]
 }
