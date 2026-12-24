@@ -1,26 +1,19 @@
 {
   "online_since": "2026-09-13",
-  "updated_at": "2026-12-24T11:00:19.517808+00:00",
+  "updated_at": "2026-12-24T14:00:08.400368+00:00",
   "price_ada": 0.932,
-  "change_24h_pct": 0.24,
-  "unique_stakers": 648,
-  "stakers_change_24h": 0,
-  "stakers_change_24h_pct": 0.0,
-  "total_staked": 12130852.434199,
-  "total_staked_change_24h": 8256.583498001099,
-  "total_staked_change_24h_pct": 0.06810903868847244,
-  "reward_pool_usdc": 987.200962,
-  "reward_pool_change_24h": 154.63010399999996,
-  "reward_pool_change_24h_pct": 18.572605864616985,
+  "change_24h_pct": -1.72,
+  "unique_stakers": 649,
+  "stakers_change_24h": 1,
+  "stakers_change_24h_pct": 0.15432098765432098,
+  "total_staked": 12266844.699978998,
+  "total_staked_change_24h": 144248.84927799925,
+  "total_staked_change_24h_pct": 1.1899171683567917,
+  "reward_pool_usdc": 996.947774,
+  "reward_pool_change_24h": 142.29584499999999,
+  "reward_pool_change_24h_pct": 16.64956693732566,
   "next_distribution": "2027-01-18",
   "history": [
-    {
-      "timestamp": "2026-09-25T11:16:02.264255+00:00",
-      "price_ada": 0.751,
-      "unique_stakers": 506,
-      "total_staked": 11813143.145121997,
-      "reward_pool_usdc": 878.128601
-    },
     {
       "timestamp": "2026-09-25T17:00:38.021883+00:00",
       "price_ada": 0.834,
@@ -2346,39 +2339,11 @@
       "reward_pool_usdc": 273.453773
     },
     {
-      "timestamp": "2026-12-21T11:00:11.843504+00:00",
-      "price_ada": 0.951,
-      "unique_stakers": 647,
-      "total_staked": 12029209.792119998,
-      "reward_pool_usdc": 280.018684
-    },
-    {
       "timestamp": "2026-12-21T11:29:44.280596+00:00",
       "price_ada": 0.951,
       "unique_stakers": 647,
       "total_staked": 12029209.792119998,
       "reward_pool_usdc": 280.650822
-    },
-    {
-      "timestamp": "2026-12-21T12:00:04.081225+00:00",
-      "price_ada": 0.952,
-      "unique_stakers": 647,
-      "total_staked": 12029209.792119998,
-      "reward_pool_usdc": 281.28264
-    },
-    {
-      "timestamp": "2026-12-21T12:30:19.872017+00:00",
-      "price_ada": 0.953,
-      "unique_stakers": 647,
-      "total_staked": 12029209.792119998,
-      "reward_pool_usdc": 282.008119
-    },
-    {
-      "timestamp": "2026-12-21T13:00:33.529470+00:00",
-      "price_ada": 0.953,
-      "unique_stakers": 647,
-      "total_staked": 12029209.792119998,
-      "reward_pool_usdc": 282.637604
     },
     {
       "timestamp": "2026-12-21T13:30:34.863203+00:00",
@@ -3499,6 +3464,55 @@
       "unique_stakers": 648,
       "total_staked": 12130852.434199,
       "reward_pool_usdc": 987.200962
+    },
+    {
+      "timestamp": "2026-12-24T11:26:46.722719+00:00",
+      "price_ada": 0.932,
+      "unique_stakers": 649,
+      "total_staked": 12266844.699978998,
+      "reward_pool_usdc": 988.022347
+    },
+    {
+      "timestamp": "2026-12-24T11:56:47.841080+00:00",
+      "price_ada": 0.932,
+      "unique_stakers": 649,
+      "total_staked": 12266844.699978998,
+      "reward_pool_usdc": 988.677399
+    },
+    {
+      "timestamp": "2026-12-24T12:26:54.695693+00:00",
+      "price_ada": 0.932,
+      "unique_stakers": 649,
+      "total_staked": 12266844.699978998,
+      "reward_pool_usdc": 989.327447
+    },
+    {
+      "timestamp": "2026-12-24T12:57:14.145625+00:00",
+      "price_ada": 0.932,
+      "unique_stakers": 649,
+      "total_staked": 12266844.699978998,
+      "reward_pool_usdc": 990.820494
+    },
+    {
+      "timestamp": "2026-12-24T13:27:31.417057+00:00",
+      "price_ada": 0.932,
+      "unique_stakers": 649,
+      "total_staked": 12266844.699978998,
+      "reward_pool_usdc": 992.066653
+    },
+    {
+      "timestamp": "2026-12-24T13:57:36.880259+00:00",
+      "price_ada": 0.932,
+      "unique_stakers": 649,
+      "total_staked": 12266844.699978998,
+      "reward_pool_usdc": 996.895352
+    },
+    {
+      "timestamp": "2026-12-24T14:00:08.400368+00:00",
+      "price_ada": 0.932,
+      "unique_stakers": 649,
+      "total_staked": 12266844.699978998,
+      "reward_pool_usdc": 996.947774
     }
   ]
 }
